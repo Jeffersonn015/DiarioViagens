@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159980923870",
+    "project_id": "diarioviagens-cedfd",
+    "storage_bucket": "diarioviagens-cedfd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159980923870:android:230b35c3a7add14ae6cb4f",
+        "android_client_info": {
+          "package_name": "com.example.diarioviagens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNCmTjyU6vnOhkNMTBc0bP3jQODySP6es"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
